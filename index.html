@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Suraj – Data Analyst, Web Designer & Digital Marketer. Explore projects in data analytics, machine learning, and web development." />
+  <meta name="keywords" content="Data Analyst, Power BI, Python, SQL, Web Designer, Portfolio" />
+  <meta name="author" content="Suraj" />
+
+  <!-- Open Graph
+  <meta property="og:title" content="Suraj | Data Analyst & Web Designer" />
+  <meta property="og:description" content="Portfolio of Suraj – Data Analyst, Web Designer, Digital Marketer." />
+  <meta property="og:type" content="website" />
+ <meta property="og:url" content="" />
+  <meta property="og:image" content="assets/og-image.png" /> -->
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Suraj | Data Analyst" />
+  <meta name="twitter:description" content="Portfolio of Suraj – Data Analyst, Web Designer, Digital Marketer." />
+
+  <title>Suraj Singh Data Analyst</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☀️</text></svg>" />
+
+  <!-- Google Fonts: Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 Free -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== SIDEBAR / NAVBAR ========== -->
+  <aside class="sidebar" id="sidebar" role="navigation" aria-label="Main navigation">
+    <div class="sidebar__logo">
+      <div class="logo-group">
+        <!-- <span class="sidebar__logo-mark"></span> -->
+        <i class="fa-solid fa-sun logo-sun" aria-hidden="true"></i>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="sidebar__nav" id="navMenu">
+      <a href="#home"     class="nav-link active" data-section="home">
+        <i class="fa-solid fa-house nav-icon" aria-hidden="true"></i>
+        <span class="nav-label">Home</span>
+      </a>
+      <a href="#skills"   class="nav-link" data-section="skills">
+        <i class="fa-solid fa-bolt nav-icon" aria-hidden="true"></i>
+        <span class="nav-label">Skills</span>
+      </a>
+      <a href="#projects" class="nav-link" data-section="projects">
+        <i class="fa-solid fa-folder nav-icon" aria-hidden="true"></i>
+        <span class="nav-label">Projects</span>
+      </a>
+      <a href="#contact"  class="nav-link" data-section="contact">
+        <i class="fa-solid fa-envelope nav-icon" aria-hidden="true"></i>
+        <span class="nav-label">Contact</span>
+      </a>
+    </nav>
+
+    <div class="sidebar__footer">
+      <span class="sidebar-credit">Made with <i class="fa-solid fa-heart" style="color:#FFD84D"></i></span>
+    </div>
+  </aside>
+
+  <!-- Mobile overlay -->
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main class="main-content" id="mainContent">
+
+    <!-- ===== HOME ===== -->
+    <section class="section" id="home" aria-label="Introduction">
+      <div class="home-grid">
+
+        <!-- Left: Profile Image -->
+        <div class="home-image-wrap fade-up">
+          <div class="profile-img-container">
+            <img
+              src="Profile.png"
+              alt="Suraj – Data Analyst"
+              class="profile-img"
+              width="280"
+              height="280"
+              loading="eager"
+            />
+          </div>
+          <div class="floating-badge badge--yellow">
+            <i class="fa-solid fa-circle-check"></i> Open to Work
+          </div>
+        </div>
+
+        <!-- Right: Intro -->
+        <div class="home-intro fade-up fade-up--delay">
+          <p class="intro-eyebrow">Hey there, I'm</p>
+          <h1 class="intro-name">Suraj Singh</h1>
+
+          <div class="typewriter-wrap">
+            <span class="typewriter-prefix">I'm a </span>
+            <span class="typewriter" id="typewriter" aria-live="polite"></span>
+            <span class="typewriter-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="intro-bio">
+            Passionate about turning raw data into meaningful stories. I build dashboards
+            that drive decisions, models that predict outcomes, and websites that convert
+            visitors all with a sharp eye for design.
+          </p>
+
+          <div class="intro-btns">
+            <a href="assets/resume.pdf" download class="btn btn--primary" aria-label="Download Suraj's resume">
+              <i class="fa-solid fa-download"></i> Download Resume
+            </a>
+            <a href="#projects" class="btn btn--outline">
+              <i class="fa-solid fa-folder-open"></i> View Projects
+            </a>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-chip">
+              <span class="stat-icon"><i class="fa-solid fa-laptop-code"></i></span>
+              <strong>5+</strong>
+              <span>Projects</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-icon"><i class="fa-solid fa-award"></i></span>
+              <strong>4+</strong>
+              <span>Certifications</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-icon"><i class="fa-solid fa-briefcase"></i></span>
+              <strong>2</strong>
+              <span>Internships</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section" id="skills" aria-label="Skills">
+      <div class="section-header fade-up">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Skills &amp; Tools</h2>
+        <p class="section-subtitle">Technologies I use to analyse, build, and design.</p>
+      </div>
+
+      <div class="skill-tabs fade-up" role="tablist" aria-label="Skill categories">
+        <button class="skill-tab active" data-filter="all"   role="tab" aria-selected="true"><i class="fa-solid fa-layer-group"></i> All</button>
+        <button class="skill-tab"        data-filter="data"  role="tab" aria-selected="false"><i class="fa-solid fa-chart-pie"></i> Data</button>
+        <button class="skill-tab"        data-filter="ml"    role="tab" aria-selected="false"><i class="fa-solid fa-microchip"></i> ML / AI</button>
+        <button class="skill-tab"        data-filter="web"   role="tab" aria-selected="false"><i class="fa-solid fa-code"></i> Web</button>
+        <button class="skill-tab"        data-filter="tools" role="tab" aria-selected="false"><i class="fa-solid fa-screwdriver-wrench"></i> Tools</button>
+      </div>
+
+      <div class="skills-grid" id="skillsGrid"></div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section" id="projects" aria-label="Projects">
+      <div class="section-header fade-up">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">A selection of real work across analytics, ML, and the web.</p>
+      </div>
+
+      <div class="project-filters fade-up" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-cat="all"><i class="fa-solid fa-list"></i> All</button>
+        <button class="filter-btn" data-cat="data">
+          <i class="fa-solid fa-chart-bar"></i> Data Analytics
+        </button>
+        <button class="filter-btn" data-cat="ml">
+          <i class="fa-solid fa-robot"></i> Machine Learning
+        </button>
+        <button class="filter-btn" data-cat="web">
+          <i class="fa-solid fa-globe"></i> Web Dev
+        </button>
+        <button class="filter-btn" data-cat="ai">
+          <i class="fa-solid fa-wand-magic-sparkles"></i> AI Projects
+        </button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section section--contact" id="contact" aria-label="Contact">
+      <div class="section-header fade-up">
+        <span class="section-tag">Say Hello</span>
+        <h2 class="section-title">Contact</h2>
+        <p class="section-subtitle">Let's build something great together.</p>
+      </div>
+
+      <div class="contact-card fade-up" role="region" aria-label="Contact information">
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <i class="fa-solid fa-envelope"></i>
+            </span>
+            <div>
+              <p class="contact-label">Email</p>
+              <a href="mailto:suraj.datascience24@gmail.com" class="contact-value">suraj.datascience24@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <i class="fa-solid fa-mobile-screen"></i>
+            </span>
+            <div>
+              <p class="contact-label">Phone</p>
+              <a href="tel:+918328510936" class="contact-value">+91 8328510936</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </span>
+            <div>
+              <p class="contact-label">LinkedIn</p>
+              <a href="https://www.linkedin.com/in/suraj-singh-data-science/" target="_blank" rel="noopener noreferrer" class="contact-value">linkedin.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <i class="fa-brands fa-github"></i>
+            </span>
+            <div>
+              <p class="contact-label">GitHub</p>
+              <a href="https://github.com/surajsingh241205" target="_blank" rel="noopener noreferrer" class="contact-value">github.com</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-divider" aria-hidden="true"></div>
+
+        <div class="contact-actions">
+          <a href="mailto:suraj.datascience24@gmail.com" class="btn btn--primary">
+            <i class="fa-solid fa-paper-plane"></i> Send Email
+          </a>
+          <a href="https://www.linkedin.com/in/suraj-singh-data-science/" target="_blank" rel="noopener noreferrer" class="btn btn--outline">
+            <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+          </a>
+          <a href="https://github.com/surajsingh241205" target="_blank" rel="noopener noreferrer" class="btn btn--outline">
+            <i class="fa-brands fa-github"></i> GitHub
+          </a>
+          <a href="https://www.instagram.com/suraj_singh.py?igsh=MXM2aGdxdGk1NmJwYg==" target="_blank" rel="noopener noreferrer" class="btn btn--outline">
+            <i class="fa-brands fa-instagram"></i> Instagram
+          </a>
+          <a href="https://chat.whatsapp.com/CURGDuHkBH0BPbgY573Y3e" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">
+            <i class="fa-brands fa-whatsapp"></i> Join WhatsApp Community
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <p>© 2026 <strong>Suraj</strong>. Built with <i class="fa-solid fa-mug-hot"></i> and curiosity.</p>
+    </footer>
+
+  </main>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- ===== PROJECT MODAL ===== -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-label="Project details" hidden>
+    <div class="modal" id="modal">
+      <button class="modal__close" id="modalClose" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
